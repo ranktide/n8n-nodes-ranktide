@@ -1,0 +1,52 @@
+{
+	"name": "n8n-nodes-ranktide",
+	"version": "1.0.0",
+	"description": "Start n8n workflows from Ranktide events and use the Ranktide REST API",
+	"license": "MIT",
+	"homepage": "https://ranktide.io/docs/integrations",
+	"keywords": [
+		"n8n-community-node-package",
+		"ranktide",
+		"seo"
+	],
+	"author": {
+		"name": "Ranktide",
+		"email": "support@ranktide.io"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ranktide/n8n-nodes-ranktide.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "node --test \"test/*.test.cjs\"",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/RanktideApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Ranktide/Ranktide.node.js",
+			"dist/nodes/RanktideTrigger/RanktideTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.4.1",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

@@ -1,0 +1,13 @@
+# Changelog
+
+## 1.0.0
+
+- The Ranktide Trigger subscribes itself when you activate a workflow and unsubscribes when you deactivate it. It uses the Ranktide API credential, so there is no webhook URL to paste into Ranktide and no signing secret to copy.
+- Choose one or more events in the trigger.
+- Removed the Ranktide webhook signing secret credential. Workflows built with 0.2.0 need the Ranktide Trigger added again.
+- Rewritten in TypeScript with the n8n node CLI.
+
+## 0.2.0
+
+- Ranktide action node: get a project summary, list approved fixes, log a change, submit IndexNow URLs, and quote or start a prospect snapshot.
+- Ranktide Trigger that verified events sent to a webhook URL added by hand in Ranktide.

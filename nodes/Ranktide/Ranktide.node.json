@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-ranktide.ranktide",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Analytics"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://ranktide.io/docs/api"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://ranktide.io/docs/integrations#automation-recipes"
+			}
+		]
+	}
+}

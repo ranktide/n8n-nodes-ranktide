@@ -1,0 +1,76 @@
+# Publishes n8n-nodes-ranktide to npm when main has a version that npm does
+# not. Authentication is npm trusted publishing (OIDC), so no token is stored
+# here, and npm adds a provenance statement on its own.
+
+name: Publish
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Publish to npm
+    # A manual run from another branch must not publish.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+
+      # Trusted publishing needs npm 11.5.1 or later.
+      - name: Update npm
+        run: npm install --global npm@11
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Test
+        run: npm test
+
+      - name: Check whether this version is on npm
+        id: version
+        run: |
+          spec="$(node -p 'const { name, version } = require("./package.json"); `${name}@${version}`')"
+          if npm view "$spec" version --json > "$RUNNER_TEMP/view.json" 2>/dev/null; then
+            echo "$spec is already on npm."
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+          elif grep -q '"E404"' "$RUNNER_TEMP/view.json"; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          else
+            cat "$RUNNER_TEMP/view.json"
+            exit 1
+          fi
+
+      - name: Publish
+        if: steps.version.outputs.publish == 'true'
+        env:
+          # prepublishOnly runs `n8n-node prerelease`, which refuses a publish
+          # without this so that nobody publishes from a laptop by mistake.
+          RELEASE_MODE: 'true'
+        run: npm publish --access public

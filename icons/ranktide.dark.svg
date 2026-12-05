@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ranktide">
+  <mask id="ranktide-waves-dark">
+    <circle cx="32" cy="32" r="30" fill="#fff"/>
+    <path d="M-2 38c6 0 8-4 14-4s8 4 14 4 8-4 14-4 8 4 14 4 8-4 14-4" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-2 49c6 0 8-4 14-4s8 4 14 4 8-4 14-4 8 4 14 4 8-4 14-4" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+  </mask>
+  <circle cx="32" cy="32" r="30" fill="#FAFAF7" mask="url(#ranktide-waves-dark)"/>
+</svg>
