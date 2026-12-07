@@ -2,6 +2,7 @@
 export const RANKTIDE_EVENTS = [
 	{ name: 'AI Visibility Drops', value: 'ai_visibility.dropped' },
 	{ name: 'Approved Requests', value: 'approval.approved' },
+	{ name: 'Automatic Review Replies', value: 'local_review.auto_replied' },
 	{ name: 'Broken Cited Pages', value: 'cited_page.broken' },
 	{ name: 'Business Profile Changes', value: 'business_profile.changed' },
 	{ name: 'Business Profile Standing Changes', value: 'business_profile.standing_changed' },

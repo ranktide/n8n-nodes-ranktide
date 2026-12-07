@@ -38,7 +38,7 @@ Events:
 - AI visibility drops, contradicted AI facts and broken cited pages
 - Ranking drops, map ranking drops, page SEO regressions and pages that left Google's index
 - New critical audit issues
-- New Google reviews, rejected review replies, and Business Profile changes, standing changes and rejected posts
+- New Google reviews, rejected review replies, automatic review replies, and Business Profile changes, standing changes and rejected posts
 - Post series batches drafted, and paused post series
 - Client approvals and requested changes
 - New prospect leads and viewed prospect snapshots

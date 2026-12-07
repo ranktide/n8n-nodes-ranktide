@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0
+
+- New trigger event, Automatic Review Replies: fires when a reply to a 4 or 5 star Google review was sent without someone approving it, or could not be sent, with the reply and its state.
+
 ## 1.2.0
 
 - New trigger events for Business Profile post series that keep themselves going. Post Series Batches Drafted fires when a series has drafted its next batch, which waits for approval. Paused Post Series fires when a series stops drafting new batches, with the reason.
