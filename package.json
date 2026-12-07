@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-ranktide",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"description": "Start n8n workflows from Ranktide events and use the Ranktide REST API",
 	"license": "MIT",
 	"homepage": "https://ranktide.io/docs/integrations",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- New trigger event, Map Ranking Drops: fires when a scheduled map check finds a business's local rankings fell past the thresholds set on its tracker.
+
 ## 1.0.0
 
 - The Ranktide Trigger subscribes itself when you activate a workflow and unsubscribes when you deactivate it. It uses the Ranktide API credential, so there is no webhook URL to paste into Ranktide and no signing secret to copy.
