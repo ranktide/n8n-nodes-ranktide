@@ -9,6 +9,7 @@ export const RANKTIDE_EVENTS = [
 	{ name: 'Contradicted AI Facts', value: 'ai_fact.contradicted' },
 	{ name: 'Failed Fix Publishing', value: 'fix.publish_failed' },
 	{ name: 'Low Credit Balance', value: 'billing.low_credits' },
+	{ name: 'Map Ranking Drops', value: 'local_rank.dropped' },
 	{ name: 'New Critical Audit Issues', value: 'audit.new_critical_issues' },
 	{ name: 'New Fix Pull Requests', value: 'fix.pr_opened' },
 	{ name: 'New Google Reviews', value: 'local_review.created' },
