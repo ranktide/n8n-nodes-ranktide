@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- New trigger events for Business Profile post series that keep themselves going. Post Series Batches Drafted fires when a series has drafted its next batch, which waits for approval. Paused Post Series fires when a series stops drafting new batches, with the reason.
+
 ## 1.1.0
 
 - New trigger event, Map Ranking Drops: fires when a scheduled map check finds a business's local rankings fell past the thresholds set on its tracker.

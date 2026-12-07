@@ -16,6 +16,8 @@ export const RANKTIDE_EVENTS = [
 	{ name: 'New Prospect Leads', value: 'prospect.lead_captured' },
 	{ name: 'Page SEO Regressions', value: 'page.seo_regression' },
 	{ name: "Pages That Left Google's Index", value: 'page.left_index' },
+	{ name: 'Paused Post Series', value: 'business_profile.series_paused' },
+	{ name: 'Post Series Batches Drafted', value: 'business_profile.series_drafted' },
 	{ name: 'Prospect Snapshots Viewed', value: 'prospect.viewed' },
 	{ name: 'Published Fixes', value: 'fix.published' },
 	{ name: 'Ranking Drops', value: 'rank.dropped' },
