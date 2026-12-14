@@ -25,5 +25,6 @@ export const RANKTIDE_EVENTS = [
 	{ name: 'Rejected Business Profile Posts', value: 'business_profile.post_rejected' },
 	{ name: 'Rejected Review Replies', value: 'local_review.reply_rejected' },
 	{ name: 'Reverted Fixes', value: 'fix.reverted' },
+	{ name: 'Reviews No Longer on Google', value: 'local_review.removed' },
 	{ name: 'Verified Wins', value: 'outcome.verified_win' },
 ];
