@@ -8,6 +8,7 @@ export const RANKTIDE_EVENTS = [
 	{ name: 'Business Profile Standing Changes', value: 'business_profile.standing_changed' },
 	{ name: 'Changes Requested by Clients', value: 'approval.changes_requested' },
 	{ name: 'Contradicted AI Facts', value: 'ai_fact.contradicted' },
+	{ name: 'Failed Business Profile Photo Uploads', value: 'business_profile.photo_failed' },
 	{ name: 'Failed Fix Publishing', value: 'fix.publish_failed' },
 	{ name: 'Low Credit Balance', value: 'billing.low_credits' },
 	{ name: 'Map Ranking Drops', value: 'local_rank.dropped' },
