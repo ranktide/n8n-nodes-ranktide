@@ -6,6 +6,7 @@ export const RANKTIDE_EVENTS = [
 	{ name: 'Broken Cited Pages', value: 'cited_page.broken' },
 	{ name: 'Business Profile Changes', value: 'business_profile.changed' },
 	{ name: 'Business Profile Standing Changes', value: 'business_profile.standing_changed' },
+	{ name: 'Business Profiles Marked Closed', value: 'business_profile.closed' },
 	{ name: 'Changes Requested by Clients', value: 'approval.changes_requested' },
 	{ name: 'Contradicted AI Facts', value: 'ai_fact.contradicted' },
 	{ name: 'Failed Business Profile Photo Uploads', value: 'business_profile.photo_failed' },
